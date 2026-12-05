@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/nanoclaw-logo.png" alt="NanoClaw" width="400">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-agents-dark.svg"><img src="assets/logo-agents-light.svg" alt="GRIM Agents" width="400"></picture>
 </p>
 
 <p align="center">

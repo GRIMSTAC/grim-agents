@@ -1,0 +1,6 @@
+
+# GRIM brand files: keep ours if upstream edits them too (driver registered by .grim/sync-upstream.sh)
+assets/nanoclaw-icon.png merge=ours
+assets/nanoclaw-favicon.png merge=ours
+assets/setup-splash.txt merge=ours
+assets/logo-agents-*.svg merge=ours
