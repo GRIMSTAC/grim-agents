@@ -6,6 +6,8 @@
   An AI assistant that runs agents securely in their own containers. Lightweight, built to be easily understood and completely customized for your needs.
 </p>
 
+<p align="center"><img src="brand/out/scenes/agents.svg" alt="Incoming work goes to an agent, which drafts, books and files; people approve" width="600"></p>
+
 <p align="center">
   <a href="https://nanoclaw.dev">nanoclaw.dev</a>&nbsp; • &nbsp;
   <a href="https://docs.nanoclaw.dev">docs</a>&nbsp; • &nbsp;
